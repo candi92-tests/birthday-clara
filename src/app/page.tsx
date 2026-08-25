@@ -89,15 +89,15 @@ const messages: Message[] = [
   // ==========================================================
 
   {
-    text: "> SELECCIONAR nombre, estado_de_cumpleaños",
-    type: "command",
-  },
-  {
-    text: "  DE los usuarios",
+    text: "> SELECT nombre, estado_de_cumpleaños",
     type: "sql",
   },
   {
-    text: "  DONDE nombre = 'Clara';",
+    text: "  FROM usuarios",
+    type: "sql",
+  },
+  {
+    text: "  WHERE nombre = 'Clara';",
     type: "sql",
   },
   {
@@ -504,7 +504,7 @@ const messages: Message[] = [
     type: "normal",
   },
   {
-    text: "      1 viaje memorable",
+    text: "       viajes memorables",
     type: "normal",
   },
   {
@@ -520,15 +520,15 @@ const messages: Message[] = [
     type: "normal",
   },
   {
-    text: "      1 cumpleaños anterior",
+    text: "       cumpleaños anterior",
     type: "normal",
   },
   {
-    text: "      1 nueva aventura pendiente",
+    text: "       nueva aventura pendiente",
     type: "normal",
   },
   {
-    text: "      1 cena programada",
+    text: "       cena programada",
     type: "normal",
   },
   {
@@ -553,7 +553,11 @@ const messages: Message[] = [
     type: "normal",
   },
   {
-    text: "[INFO] Estado: ESTA FUERTE",
+    text: "[INFO] Estado: ESTA FUELTE",
+    type: "success",
+  },
+  {
+    text: "[INFO] Nivel de fuerza: ████████████████████ 100%",
     type: "success",
   },
   {
