@@ -15,7 +15,7 @@ type Message = {
 
 const messages: Message[] = [
   // ==========================================================
-  // 01 — INICIO
+  // INICIO
   // ==========================================================
 
   {
@@ -48,7 +48,7 @@ const messages: Message[] = [
   },
 
   // ==========================================================
-  // 02 — BASE DE DATOS
+  // CONEXIÓN
   // ==========================================================
 
   {
@@ -85,7 +85,7 @@ const messages: Message[] = [
   },
 
   // ==========================================================
-  // 03 — CONSULTA DE CLARA
+  // CONSULTA
   // ==========================================================
 
   {
@@ -142,7 +142,7 @@ const messages: Message[] = [
   },
 
   // ==========================================================
-  // 04 — RECUERDOS
+  // HISTORIAL / RECUERDOS
   // ==========================================================
 
   {
@@ -173,8 +173,9 @@ const messages: Message[] = [
     text: "",
     type: "normal",
   },
+
   {
-    text: "[OK] VIAJE_A_NAZARÉ ✓",
+    text: "[OK] NAZARÉ_12/2024 ✓",
     type: "success",
   },
   {
@@ -194,11 +195,28 @@ const messages: Message[] = [
     type: "success",
   },
   {
+    text: "[OK] CARNAVAL_2026: CRUELA ✓",
+    type: "success",
+  },
+  {
+    text: "[OK] FERIA_DE_SAN_JUAN ✓",
+    type: "success",
+  },
+  {
+    text: "[OK] COQUETA ✓",
+    type: "success",
+  },
+  {
     text: "",
     type: "normal",
   },
+
+  // ==========================================================
+  // CONVERSACIONES
+  // ==========================================================
+
   {
-    text: "[INFO] Analizando volumen de recuerdos...",
+    text: "[INFO] Analizando volumen de conversaciones...",
     type: "normal",
   },
   {
@@ -210,7 +228,7 @@ const messages: Message[] = [
     type: "warning",
   },
   {
-    text: "[WARN] Algunos registros contienen información",
+    text: "[WARN] Algunas conversaciones contienen información",
     type: "warning",
   },
   {
@@ -251,7 +269,7 @@ const messages: Message[] = [
   },
 
   // ==========================================================
-  // 05 — CUMPLEAÑOS DEL AÑO PASADO
+  // CUMPLEAÑOS 2025
   // ==========================================================
 
   {
@@ -308,7 +326,7 @@ const messages: Message[] = [
   },
 
   // ==========================================================
-  // 06 — EVENTOS FUTUROS
+  // CAMINO DE SANTIAGO
   // ==========================================================
 
   {
@@ -401,7 +419,7 @@ const messages: Message[] = [
   },
 
   // ==========================================================
-  // 07 — CENA
+  // GASTROBAR 47
   // ==========================================================
 
   {
@@ -454,7 +472,7 @@ const messages: Message[] = [
   },
 
   // ==========================================================
-  // 08 — PERFIL DE CLARA
+  // PERFIL
   // ==========================================================
 
   {
@@ -519,17 +537,84 @@ const messages: Message[] = [
   },
 
   // ==========================================================
-  // 09 — SUGAR MOMMY
+  // FUERZA
   // ==========================================================
 
   {
-    text: "[INFO] Evaluando características del usuario...",
+    text: "[INFO] Analizando actividad física...",
     type: "normal",
+  },
+  {
+    text: "[INFO] GIMNASIO detectado.",
+    type: "normal",
+  },
+  {
+    text: "[INFO] Frecuencia: ALTA",
+    type: "normal",
+  },
+  {
+    text: "[INFO] Estado: ESTA FUERTE",
+    type: "success",
   },
   {
     text: "",
     type: "normal",
   },
+
+  // ==========================================================
+  // AVENTURA
+  // ==========================================================
+
+  {
+    text: "[INFO] Analizando espíritu aventurero...",
+    type: "normal",
+  },
+  {
+    text: "[INFO] CAMINO_DE_SANTIAGO detectado.",
+    type: "normal",
+  },
+  {
+    text: "[INFO] Nivel de aventura: ████████████████████ 100%",
+    type: "success",
+  },
+  {
+    text: "",
+    type: "normal",
+  },
+
+  // ==========================================================
+  // ATRACTIVO
+  // ==========================================================
+
+  {
+    text: "[INFO] Comparando parámetros de atractivo...",
+    type: "normal",
+  },
+  {
+    text: "[INFO] Atractivo: ████████████████████ 100%",
+    type: "success",
+  },
+  {
+    text: "",
+    type: "normal",
+  },
+  {
+    text: "[INFO] Contraste con registros externos...",
+    type: "normal",
+  },
+  {
+    text: "[OK] COQUETA: CONFIRMA RESULTADO ✓",
+    type: "success",
+  },
+  {
+    text: "",
+    type: "normal",
+  },
+
+  // ==========================================================
+  // EDAD
+  // ==========================================================
+
   {
     text: "[INFO] Comparando parámetros de edad...",
     type: "normal",
@@ -542,18 +627,11 @@ const messages: Message[] = [
     text: "",
     type: "normal",
   },
-  {
-    text: "[INFO] Comparando parámetros de atractivo...",
-    type: "normal",
-  },
-  {
-    text: "[INFO] Atractivo: ████████████████████ 100%",
-    type: "normal",
-  },
-  {
-    text: "",
-    type: "normal",
-  },
+
+  // ==========================================================
+  // ALGORITMO
+  // ==========================================================
+
   {
     text: "[INFO] Ejecutando algoritmo de clasificación...",
     type: "normal",
@@ -612,7 +690,7 @@ const messages: Message[] = [
   },
 
   // ==========================================================
-  // 10 — CONCLUSIÓN
+  // CONCLUSIÓN
   // ==========================================================
 
   {
@@ -641,7 +719,7 @@ const messages: Message[] = [
   },
 
   // ==========================================================
-  // 11 — PREPARACIÓN FINAL
+  // PREPARACIÓN FINAL
   // ==========================================================
 
   {
@@ -674,7 +752,7 @@ const messages: Message[] = [
   },
 
   // ==========================================================
-  // 12 — DEPLOYMENT
+  // DEPLOYMENT
   // ==========================================================
 
   {
@@ -738,16 +816,37 @@ export default function Home() {
 
       index++;
 
-      // VELOCIDAD ORIGINAL
-      const delay =
-        message.text === ""
-          ? 160
-          : 280;
+      // Velocidad optimizada para móvil
+      let delay = 500;
+
+      if (message.text === "") {
+        delay = 250;
+      }
+
+      if (message.type === "command") {
+        delay = 650;
+      }
+
+      if (message.type === "sql") {
+        delay = 600;
+      }
+
+      if (message.type === "success") {
+        delay = 650;
+      }
+
+      if (message.type === "warning") {
+        delay = 750;
+      }
+
+      if (message.type === "critical") {
+        delay = 1100;
+      }
 
       timer = setTimeout(showNext, delay);
     };
 
-    timer = setTimeout(showNext, 750);
+    timer = setTimeout(showNext, 600);
 
     return () => clearTimeout(timer);
   }, []);
@@ -757,9 +856,7 @@ export default function Home() {
 
       <div className="w-full max-w-md">
 
-        {/* ==================================================
-            TERMINAL
-        ================================================== */}
+        {/* TERMINAL */}
 
         <div className="overflow-hidden rounded-xl border border-green-900 bg-[#030603] shadow-[0_0_40px_rgba(34,197,94,0.15)]">
 
@@ -866,10 +963,10 @@ export default function Home() {
 
                 <div className="mt-5 text-cyan-400 text-xs">
 
-                  &gt; SELECT happiness
+                  &gt; SET happiness = ∞
                   <br />
 
-                  &nbsp;&nbsp;FROM Clara;
+                  &nbsp;&nbsp;WHERE user = 'Clara';
 
                 </div>
 
@@ -878,7 +975,7 @@ export default function Home() {
                 </div>
 
                 <div className="mt-5 text-green-400 text-xs">
-                  [STATUS] SUGAR_MOMMY: ONLINE ✓
+                  [STATUS] SUGAR_MOMMY: TRUE ✓
                 </div>
 
                 <div className="text-green-400 text-xs">

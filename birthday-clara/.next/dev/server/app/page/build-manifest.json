@@ -1,0 +1,39 @@
+{
+  "devFiles": [],
+  "ampDevFiles": [],
+  "polyfillFiles": [
+    "static/chunks/1ppw_next_dist_build_polyfills_polyfill-nomodule.js"
+  ],
+  "lowPriorityFiles": [],
+  "rootMainFiles": [
+    "static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_212jjal._.js",
+    "static/chunks/1ppw_next_dist_compiled_next-devtools_index_1bhgflx.js",
+    "static/chunks/1ppw_next_dist_compiled_react-dom_10m64sh._.js",
+    "static/chunks/1ppw_next_dist_compiled_react-server-dom-turbopack_1oojwvm._.js",
+    "static/chunks/1ppw_next_dist_compiled_0-c40s-._.js",
+    "static/chunks/1ppw_next_dist_client_20pwoo-._.js",
+    "static/chunks/1ppw_next_dist_05-qt0s._.js",
+    "static/chunks/1ppw_@swc_helpers_cjs_16lvlco._.js",
+    "static/chunks/birthday-clara_1anvha4._.js",
+    "static/chunks/turbopack-birthday-clara_0v-96tb._.js"
+  ],
+  "pages": {},
+  "ampFirstPages": [],
+  "rootMainFilesTree": {
+    "/page": [
+      "static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_212jjal._.js",
+      "static/chunks/1ppw_next_dist_compiled_next-devtools_index_1bhgflx.js",
+      "static/chunks/1ppw_next_dist_compiled_react-dom_10m64sh._.js",
+      "static/chunks/1ppw_next_dist_compiled_react-server-dom-turbopack_1oojwvm._.js",
+      "static/chunks/1ppw_next_dist_compiled_0-c40s-._.js",
+      "static/chunks/1ppw_next_dist_client_20pwoo-._.js",
+      "static/chunks/1ppw_next_dist_05-qt0s._.js",
+      "static/chunks/1ppw_@swc_helpers_cjs_16lvlco._.js",
+      "static/chunks/birthday-clara_1anvha4._.js",
+      "static/chunks/turbopack-birthday-clara_0v-96tb._.js",
+      "static/chunks/birthday-clara_219uq1s._.js"
+    ]
+  },
+  "pagesChunkGroupBootstrapParams": {},
+  "chunkLoadingGlobal": "TURBOPACK"
+}
