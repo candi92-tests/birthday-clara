@@ -607,7 +607,7 @@ const messages: Message[] = [
     type: "normal",
   },
   {
-    text: "[OK] COQUETA: CONFIRMA RESULTADO ✓",
+    text: "[OK] PUBLICACION_IG_COQUETA: CONFIRMA RESULTADO ✓",
     type: "success",
   },
   {
